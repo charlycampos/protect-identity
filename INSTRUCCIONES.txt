@@ -1,0 +1,73 @@
+============================================
+   PROTECT IDENTITY - Como usar el sistema
+============================================
+
+REQUISITOS (solo la primera vez)
+---------------------------------
+- Anaconda instalado
+- Node.js 18 o superior instalado
+
+
+INSTALACION (solo la primera vez)
+----------------------------------
+1. Abre Anaconda Prompt
+2. Navega a la carpeta del proyecto:
+      cd "D:\Usuarios\ccampos\Documents\Python Scripts\protect_identity\protect_identity"
+3. Ejecuta:
+      instalar.bat
+4. Espera a que termine. Debe decir "Instalacion completada".
+
+
+COMO INICIAR EL SISTEMA
+------------------------
+1. Abre Anaconda Prompt
+2. Navega a la carpeta del proyecto:
+      cd "D:\Usuarios\ccampos\Documents\Python Scripts\protect_identity\protect_identity"
+3. Ejecuta:
+      iniciar.bat
+4. Se abren dos ventanas negras (backend y frontend).
+   NO las cierres mientras uses el sistema.
+5. El navegador se abre solo en: http://localhost:5173
+
+
+COMO USAR LA APLICACION
+------------------------
+Paso 1 - CARGAR
+   Arrastra o selecciona el PDF escaneado.
+   El sistema convierte cada pagina a imagen (todo local, sin internet).
+
+Paso 2 - ANONIMIZAR
+   - Dibuja un rectangulo con el mouse sobre el dato sensible.
+   - Elige la categoria: NNA, PADRE, MADRE, TUTOR, DNI, DIRECCION, etc.
+   - El sistema asigna automaticamente el alias: [NNA-01], [PADRE-01]...
+   - Si el mismo nombre aparece en otra pagina, dibuja encima y
+     selecciona el alias ya creado en la seccion "Ya registradas".
+   - Usa Ctrl+Z para deshacer la ultima redaccion.
+   - Navega entre paginas con los botones numerados.
+
+Paso 3 - REVISAR Y DESCARGAR
+   - Haz click en "Ver revision final" (panel derecho).
+   - Revisa cada pagina con las redacciones aplicadas.
+   - Verifica la tabla de equivalencias.
+   - Haz click en "Descargar imagenes + JSON".
+   - Se descarga un ZIP con:
+       * pagina_01.png, pagina_02.png ... (imagenes anonimizadas)
+       * tabla_equivalencias.json         (mapa de alias)
+
+
+COMO CERRAR EL SISTEMA
+------------------------
+Cierra las dos ventanas negras (Backend y Frontend).
+
+
+NOTAS IMPORTANTES
+------------------
+- Todo el procesamiento es LOCAL. Ningun dato sale a internet.
+- El PDF original nunca se modifica. Se trabaja sobre copias en memoria.
+- Los pixeles de los datos sensibles se destruyen permanentemente
+  en las imagenes de salida. No son recuperables.
+- Las imagenes descargadas son el insumo para el siguiente modulo
+  de OCR y generacion de resoluciones.
+
+
+============================================
